@@ -9,5 +9,3 @@ A collection of laboratory works focused on Object-Oriented Programming in C#.
 - [Lab 3 - Combat Simulator Model](src/Lab3)
 - [Lab 4 - File System Management Application](src/Lab4)
 - [Lab 5 - ATM System](src/Lab5)
-
-More labs will be added progressively.
