@@ -1,0 +1,39 @@
+@Web_HostAddress = http://localhost:1487
+POST {{Web_HostAddress}}/api/session/admin
+Content-Type: application/json
+
+{
+  "SystemPassword" : "admin123"
+}
+
+###
+POST {{Web_HostAddress}}/api/bill/create
+Content-Type: application/json
+
+{
+  "sessionId": "2feffafc-5287-4f6b-b9c3-d36271c085ee",
+  "billNumber": "10000001",
+  "pin": "1234"
+}
+
+###
+
+POST {{Web_HostAddress}}/api/session/user
+Content-Type: application/json
+
+{
+  "billNumber": "10000001",
+  "pin": "1234"
+}
+
+###
+POST {{Web_HostAddress}}/api/bill/replenish
+Content-Type: application/json
+
+{
+  "sessionId" : "26f195a0-ecad-4742-9056-96edf098c39e",
+  "amount": 300
+}
+
+###
+GET {{Web_HostAddress}}/api/bill/balance?sessionId=26f195a0-ecad-4742-9056-96edf098c39e
