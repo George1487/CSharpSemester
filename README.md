@@ -1,6 +1,6 @@
-# CSharpSemester
+# CSharp
 
-A collection of laboratory works focused on Object-Oriented Programming in C#.
+A collection of works focused on Object-Oriented Programming in C#.
 
 ## Labs
 
